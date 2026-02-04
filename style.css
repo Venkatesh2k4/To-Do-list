@@ -1,0 +1,67 @@
+body {
+  text-align: center;
+  background-color: #6495ed;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#wrapper {
+  width: 450px;
+  background-color: #000365;
+  margin: 120px auto;
+  padding: 30px;
+  border-radius: 25px;
+}
+
+#task {
+  width: 300px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+#add {
+  padding: 8px 15px;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: left;
+}
+
+li {
+  padding: 10px;
+  background-color: #1e2a78;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li span {
+  cursor: pointer;
+}
+
+li.done span {
+  text-decoration: line-through;
+  color: lightgray;
+}
+
+button {
+  background-color: #f2f205;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#alert {
+  display: none;
+  color: red;
+  font-weight: bold;
+}
